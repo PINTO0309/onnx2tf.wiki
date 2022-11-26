@@ -1,4 +1,4 @@
-*Report generated at 2022-11-26T04:18:57Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([3552106167](https://github.com/PINTO0309/onnx2tf/actions/runs/3552106167)).*
+*Report generated at 2022-11-26T06:58:40Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([3552566234](https://github.com/PINTO0309/onnx2tf/actions/runs/3552566234)).*
 
 ## Environment
 Package | Version
@@ -6,7 +6,7 @@ Package | Version
 Platform | Linux-5.15.0-1023-azure-x86_64-with-glibc2.2.5
 Python | 3.8.14 (default, Sep  7 2022, 14:28:32)  [GCC 9.4.0]
 onnx | 1.12.0
-onnx2tf | 1.1.34 ([08122d2](https://github.com/PINTO0309/onnx2tf/commit/08122d2172d02980f79a00ab2036dec1570121ea))
+onnx2tf | 1.1.34 ([1c66f31](https://github.com/PINTO0309/onnx2tf/commit/1c66f31d95080aeaa3bdaf05b78fbc2af5697e7a))
 tensorflow | 2.10.0
 
 ## Summary
@@ -56,12 +56,12 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 30. resnet50-v1-12 | 8 | 12 | :ok: | :ok:
 :heavy_check_mark: | 31. resnet50-v2-7 | 4 | 7 | :ok: | :ok:
 :heavy_check_mark: | 32. retinanet-9 | 6 | 9 | :ok: | :ok:
-:heavy_check_mark: | 33. squeezenet1 | 8 | 12 | :ok: | :ok:
+:heavy_check_mark: | 33. squeezenet1.0-12 | 8 | 12 | :ok: | :ok:
 :heavy_check_mark: | 34. super-resolution-10 | 8 | 10 | :ok: | :ok:
 :heavy_check_mark: | 35. tinyyolov2-8 | 8 | 8 | :ok: | :ok:
 :heavy_check_mark: | 36. version-RFB-640 | 8 | 9 | :ok: | :ok:
 :heavy_check_mark: | 37. yolact_edge_mobilenetv2_550x550 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 38. yolov7_tiny_head_0 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 38. yolov7_tiny_head_0.768_post_480x640 | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 39. yolox_nano_192x192 | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 40. yolox_nano_416x416 | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 41. yolox_s | 8 | 11 | :ok: | :ok:
