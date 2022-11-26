@@ -1,0 +1,70 @@
+*Report generated at 2022-11-26T03:47:13Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([3551978912](https://github.com/PINTO0309/onnx2tf/actions/runs/3551978912)).*
+
+## Environment
+Package | Version
+---- | -----
+Platform | Linux-5.15.0-1023-azure-x86_64-with-glibc2.2.5
+Python | 3.8.14 (default, Sep  7 2022, 14:28:32)  [GCC 9.4.0]
+onnx | 1.12.0
+onnx2tf | 1.1.34 ([1479af1](https://github.com/PINTO0309/onnx2tf/commit/1479af1c664f89d3d477edd6ea71e85284f36f96))
+tensorflow | 2.10.0
+
+## Summary
+Value | Count
+---- | -----
+Total | 42
+:heavy_check_mark: Passed | 42
+:warning: Limitation | 0
+:x: Failed | 0
+:heavy_minus_sign: Skipped | 0
+
+## Details
+
+### 1. models
+.
+
+Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
+------ | ----- | -- | ----- | ------------ | -----------------
+:heavy_check_mark: | 1. ResNet101-DUC-12 | 4 | 12 | :ok: | :ok:
+:heavy_check_mark: | 2. age_googlenet | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 3. arcfaceresnet100-8 | 8 | 8 | :ok: | :ok:
+:heavy_check_mark: | 4. baseline_simplified | 8 | 13 | :ok: | :ok:
+:heavy_check_mark: | 5. bvlcalexnet-12 | 8 | 12 | :ok: | :ok:
+:heavy_check_mark: | 6. caffenet-12 | 8 | 12 | :ok: | :ok:
+:heavy_check_mark: | 7. densenet-12 | 8 | 12 | :ok: | :ok:
+:heavy_check_mark: | 8. digits | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 9. efficientformer_l1 | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 10. efficientnet-lite4-11_nchw | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 11. effnet_opset11_dynamic_axis | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 12. emotion-ferplus-8_rename | 8 | 8 | :ok: | :ok:
+:heavy_check_mark: | 13. face_detection_yunet_2022mar | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 14. face_recognition_sface_2021dec-act_int8-wt_int8-quantized | 8 | 11 | ValidationError: No Op registered for QLinearMul with domain_version of 11 | :ok:
+:heavy_check_mark: | 15. face_recognition_sface_2021dec | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 16. gender_googlenet | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 17. inception-v2-9 | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 18. mobilenetv2-12 | 8 | 12 | :ok: | :ok:
+:heavy_check_mark: | 19. mosaic-9 | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 20. mosaic_11 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 21. movenet_multipose_lightning_192x256_p6 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 22. nanodet-plus-m_416 | 8 | 10 | :ok: | :ok:
+:heavy_check_mark: | 23. object_tracking_dasiamrpn_kernel_cls1_2021nov | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 24. object_tracking_dasiamrpn_kernel_r1_2021nov | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 25. object_tracking_dasiamrpn_model_2021nov | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 26. qlinear_conv_tensor_test | 8 | 13 | :ok: | :ok:
+:heavy_check_mark: | 27. rcnn-ilsvrc13-9 | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 28. regnet_x_400mf | 8 | 14 | :ok: | :ok:
+:heavy_check_mark: | 29. resnet18-v1-7 | 8 | 8 | :ok: | :ok:
+:heavy_check_mark: | 30. resnet50-v1-12 | 8 | 12 | :ok: | :ok:
+:heavy_check_mark: | 31. resnet50-v2-7 | 4 | 7 | :ok: | :ok:
+:heavy_check_mark: | 32. retinanet-9 | 6 | 9 | :ok: | :ok:
+:heavy_check_mark: | 33. squeezenet1 | 8 | 12 | :ok: | :ok:
+:heavy_check_mark: | 34. super-resolution-10 | 8 | 10 | :ok: | :ok:
+:heavy_check_mark: | 35. tinyyolov2-8 | 8 | 8 | :ok: | :ok:
+:heavy_check_mark: | 36. version-RFB-640 | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 37. yolact_edge_mobilenetv2_550x550 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 38. yolov7_tiny_head_0 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 39. yolox_nano_192x192 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 40. yolox_nano_416x416 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 41. yolox_s | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 42. zfnet512-12 | 7 | 12 | :ok: | :ok:
+
