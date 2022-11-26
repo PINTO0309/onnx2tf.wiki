@@ -1,4 +1,4 @@
-*Report generated at 2022-11-26T03:47:13Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([3551978912](https://github.com/PINTO0309/onnx2tf/actions/runs/3551978912)).*
+*Report generated at 2022-11-26T04:18:57Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([3552106167](https://github.com/PINTO0309/onnx2tf/actions/runs/3552106167)).*
 
 ## Environment
 Package | Version
@@ -6,7 +6,7 @@ Package | Version
 Platform | Linux-5.15.0-1023-azure-x86_64-with-glibc2.2.5
 Python | 3.8.14 (default, Sep  7 2022, 14:28:32)  [GCC 9.4.0]
 onnx | 1.12.0
-onnx2tf | 1.1.34 ([1479af1](https://github.com/PINTO0309/onnx2tf/commit/1479af1c664f89d3d477edd6ea71e85284f36f96))
+onnx2tf | 1.1.34 ([08122d2](https://github.com/PINTO0309/onnx2tf/commit/08122d2172d02980f79a00ab2036dec1570121ea))
 tensorflow | 2.10.0
 
 ## Summary
@@ -21,7 +21,6 @@ Total | 42
 ## Details
 
 ### 1. models
-.
 
 Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 ------ | ----- | -- | ----- | ------------ | -----------------
