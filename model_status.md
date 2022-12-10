@@ -1,4 +1,4 @@
-*Report generated at 2022-12-08T16:18:02Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([3649749431](https://github.com/PINTO0309/onnx2tf/actions/runs/3649749431)).*
+*Report generated at 2022-12-10T10:35:40Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([3663720781](https://github.com/PINTO0309/onnx2tf/actions/runs/3663720781)).*
 
 ## Environment
 Package | Version
@@ -6,14 +6,14 @@ Package | Version
 Platform | Linux-5.15.0-1023-azure-x86_64-with-glibc2.2.5
 Python | 3.8.15 (default, Dec  2 2022, 11:48:22)  [GCC 9.4.0]
 onnx | 1.12.0
-onnx2tf | 1.2.4 ([03ba07a](https://github.com/PINTO0309/onnx2tf/commit/03ba07a62084326cff2eed9ebcfcf7b2e2a14eeb))
+onnx2tf | 1.2.5 ([8b74ff0](https://github.com/PINTO0309/onnx2tf/commit/8b74ff0911e36840c06b7f8b97949a40c274fbd8))
 tensorflow | 2.10.0
 
 ## Summary
 Value | Count
 ---- | -----
-Total | 50
-:heavy_check_mark: Passed | 50
+Total | 51
+:heavy_check_mark: Passed | 51
 :warning: Limitation | 0
 :x: Failed | 0
 :heavy_minus_sign: Skipped | 0
@@ -54,24 +54,25 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 28. object_tracking_dasiamrpn_kernel_cls1_2021nov | 8 | 9 | :ok: | :ok:
 :heavy_check_mark: | 29. object_tracking_dasiamrpn_kernel_r1_2021nov | 8 | 9 | :ok: | :ok:
 :heavy_check_mark: | 30. object_tracking_dasiamrpn_model_2021nov | 8 | 9 | :ok: | :ok:
-:heavy_check_mark: | 31. qlinear_conv_tensor_test | 8 | 13 | :ok: | :ok:
-:heavy_check_mark: | 32. rcnn-ilsvrc13-9 | 8 | 9 | :ok: | :ok:
-:heavy_check_mark: | 33. regnet_x_400mf | 8 | 14 | :ok: | :ok:
-:heavy_check_mark: | 34. resnet18-v1-7 | 8 | 8 | :ok: | :ok:
-:heavy_check_mark: | 35. resnet50-v1-12 | 8 | 12 | :ok: | :ok:
-:heavy_check_mark: | 36. resnet50-v2-7 | 4 | 7 | :ok: | :ok:
-:heavy_check_mark: | 37. retinanet-9 | 6 | 9 | :ok: | :ok:
-:heavy_check_mark: | 38. squeezenet1.0-12 | 8 | 12 | :ok: | :ok:
-:heavy_check_mark: | 39. super-resolution-10 | 8 | 10 | :ok: | :ok:
-:heavy_check_mark: | 40. tinyyolov2-8 | 8 | 8 | :ok: | :ok:
-:heavy_check_mark: | 41. version-RFB-640 | 8 | 9 | :ok: | :ok:
-:heavy_check_mark: | 42. yolact_edge_mobilenetv2_550x550 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 43. yolact_regnetx_600mf_d2s_31classes_512x512 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 44. yolact_regnetx_800mf_20classes_512x512 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 45. yolov7_tiny_head_0.768_post_480x640 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 46. yolox_nano_192x192 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 47. yolox_nano_416x416 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 48. yolox_s | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 49. zero_dce_640_dele | 8 | 9 | :ok: | :ok:
-:heavy_check_mark: | 50. zfnet512-12 | 7 | 12 | :ok: | :ok:
+:heavy_check_mark: | 31. pidnet_S_cityscapes_192x320 | 6 | 11 | :ok: | :ok:
+:heavy_check_mark: | 32. qlinear_conv_tensor_test | 8 | 13 | :ok: | :ok:
+:heavy_check_mark: | 33. rcnn-ilsvrc13-9 | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 34. regnet_x_400mf | 8 | 14 | :ok: | :ok:
+:heavy_check_mark: | 35. resnet18-v1-7 | 8 | 8 | :ok: | :ok:
+:heavy_check_mark: | 36. resnet50-v1-12 | 8 | 12 | :ok: | :ok:
+:heavy_check_mark: | 37. resnet50-v2-7 | 4 | 7 | :ok: | :ok:
+:heavy_check_mark: | 38. retinanet-9 | 6 | 9 | :ok: | :ok:
+:heavy_check_mark: | 39. squeezenet1.0-12 | 8 | 12 | :ok: | :ok:
+:heavy_check_mark: | 40. super-resolution-10 | 8 | 10 | :ok: | :ok:
+:heavy_check_mark: | 41. tinyyolov2-8 | 8 | 8 | :ok: | :ok:
+:heavy_check_mark: | 42. version-RFB-640 | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 43. yolact_edge_mobilenetv2_550x550 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 44. yolact_regnetx_600mf_d2s_31classes_512x512 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 45. yolact_regnetx_800mf_20classes_512x512 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 46. yolov7_tiny_head_0.768_post_480x640 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 47. yolox_nano_192x192 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 48. yolox_nano_416x416 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 49. yolox_s | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 50. zero_dce_640_dele | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 51. zfnet512-12 | 7 | 12 | :ok: | :ok:
 
