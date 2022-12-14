@@ -1,4 +1,4 @@
-*Report generated at 2022-12-10T10:35:40Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([3663720781](https://github.com/PINTO0309/onnx2tf/actions/runs/3663720781)).*
+*Report generated at 2022-12-14T04:10:36Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([3691481349](https://github.com/PINTO0309/onnx2tf/actions/runs/3691481349)).*
 
 ## Environment
 Package | Version
@@ -6,14 +6,14 @@ Package | Version
 Platform | Linux-5.15.0-1023-azure-x86_64-with-glibc2.2.5
 Python | 3.8.15 (default, Dec  2 2022, 11:48:22)  [GCC 9.4.0]
 onnx | 1.12.0
-onnx2tf | 1.2.5 ([8b74ff0](https://github.com/PINTO0309/onnx2tf/commit/8b74ff0911e36840c06b7f8b97949a40c274fbd8))
+onnx2tf | 1.2.8 ([f686140](https://github.com/PINTO0309/onnx2tf/commit/f68614010b9ddf5a6ed6d1e0f07ff050f2de788a))
 tensorflow | 2.10.0
 
 ## Summary
 Value | Count
 ---- | -----
-Total | 51
-:heavy_check_mark: Passed | 51
+Total | 53
+:heavy_check_mark: Passed | 53
 :warning: Limitation | 0
 :x: Failed | 0
 :heavy_minus_sign: Skipped | 0
@@ -69,10 +69,12 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 43. yolact_edge_mobilenetv2_550x550 | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 44. yolact_regnetx_600mf_d2s_31classes_512x512 | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 45. yolact_regnetx_800mf_20classes_512x512 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 46. yolov7_tiny_head_0.768_post_480x640 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 47. yolox_nano_192x192 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 48. yolox_nano_416x416 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 49. yolox_s | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 50. zero_dce_640_dele | 8 | 9 | :ok: | :ok:
-:heavy_check_mark: | 51. zfnet512-12 | 7 | 12 | :ok: | :ok:
+:heavy_check_mark: | 46. yolo_free_nano_crowdhuman_192x320_post | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 47. yolov7_tiny_head_0.768_post_480x640 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 48. yolox_nano_192x192 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 49. yolox_nano_416x416 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 50. yolox_s | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 51. yolox_x_crowdhuman_mot17_bytetrack | 6 | 11 | :ok: | :ok:
+:heavy_check_mark: | 52. zero_dce_640_dele | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 53. zfnet512-12 | 7 | 12 | :ok: | :ok:
 
