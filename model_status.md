@@ -1,4 +1,4 @@
-*Report generated at 2022-12-28T09:50:08Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([3792881408](https://github.com/PINTO0309/onnx2tf/actions/runs/3792881408)).*
+*Report generated at 2022-12-28T10:27:31Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([3793150721](https://github.com/PINTO0309/onnx2tf/actions/runs/3793150721)).*
 
 ## Environment
 Package | Version
@@ -6,7 +6,7 @@ Package | Version
 Platform | Linux-5.15.0-1023-azure-x86_64-with-glibc2.2.5
 Python | 3.8.15 (default, Dec  2 2022, 11:48:22)  [GCC 9.4.0]
 onnx | 1.12.0
-onnx2tf | 1.3.2 ([7ee4248](https://github.com/PINTO0309/onnx2tf/commit/7ee42487a9e0135e1fd9475545f8b95837673ea0))
+onnx2tf | 1.3.3 ([dd396ee](https://github.com/PINTO0309/onnx2tf/commit/dd396ee56a215388bed79b7eb9b30592c02064e2))
 tensorflow | 2.10.0
 
 ## Summary
