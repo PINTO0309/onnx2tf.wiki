@@ -1,4 +1,4 @@
-*Report generated at 2022-12-29T11:27:34Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([3800013745](https://github.com/PINTO0309/onnx2tf/actions/runs/3800013745)).*
+*Report generated at 2022-12-29T16:17:59Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([3801572111](https://github.com/PINTO0309/onnx2tf/actions/runs/3801572111)).*
 
 ## Environment
 Package | Version
@@ -6,14 +6,14 @@ Package | Version
 Platform | Linux-5.15.0-1023-azure-x86_64-with-glibc2.2.5
 Python | 3.8.15 (default, Dec  2 2022, 11:48:22)  [GCC 9.4.0]
 onnx | 1.12.0
-onnx2tf | 1.3.5 ([2bcf09e](https://github.com/PINTO0309/onnx2tf/commit/2bcf09e9bffc8ed67bb85099cc5d1facfc9821a1))
+onnx2tf | 1.3.6 ([4f83e58](https://github.com/PINTO0309/onnx2tf/commit/4f83e58ad30c0e6fd065c834bd7f4f8a3e56e703))
 tensorflow | 2.10.0
 
 ## Summary
 Value | Count
 ---- | -----
-Total | 60
-:heavy_check_mark: Passed | 60
+Total | 63
+:heavy_check_mark: Passed | 63
 :warning: Limitation | 0
 :x: Failed | 0
 :heavy_minus_sign: Skipped | 0
@@ -50,38 +50,41 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 24. gender_googlenet | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 25. handpose_estimation_mediapipe_2022may | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 26. iat_llie_180x320 | 8 | 12 | :ok: | :ok:
-:heavy_check_mark: | 27. inception-v2-9 | 8 | 9 | :ok: | :ok:
-:heavy_check_mark: | 28. mnist-12 | 7 | 12 | :ok: | :ok:
-:heavy_check_mark: | 29. mobilenetv2-12 | 8 | 12 | :ok: | :ok:
-:heavy_check_mark: | 30. mosaic-9 | 8 | 9 | :ok: | :ok:
-:heavy_check_mark: | 31. mosaic_11 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 32. movenet_multipose_lightning_192x256_p6 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 33. nanodet-plus-m_416 | 8 | 10 | :ok: | :ok:
-:heavy_check_mark: | 34. object_tracking_dasiamrpn_kernel_cls1_2021nov | 8 | 9 | :ok: | :ok:
-:heavy_check_mark: | 35. object_tracking_dasiamrpn_kernel_r1_2021nov | 8 | 9 | :ok: | :ok:
-:heavy_check_mark: | 36. object_tracking_dasiamrpn_model_2021nov | 8 | 9 | :ok: | :ok:
-:heavy_check_mark: | 37. pidnet_S_cityscapes_192x320 | 6 | 11 | :ok: | :ok:
-:heavy_check_mark: | 38. qlinear_conv_tensor_test | 8 | 13 | :ok: | :ok:
-:heavy_check_mark: | 39. rcnn-ilsvrc13-9 | 8 | 9 | :ok: | :ok:
-:heavy_check_mark: | 40. regnet_x_400mf | 8 | 14 | :ok: | :ok:
-:heavy_check_mark: | 41. resnet18-v1-7 | 8 | 8 | :ok: | :ok:
-:heavy_check_mark: | 42. resnet50-v1-12 | 8 | 12 | :ok: | :ok:
-:heavy_check_mark: | 43. resnet50-v2-7 | 4 | 7 | :ok: | :ok:
-:heavy_check_mark: | 44. retinanet-9 | 6 | 9 | :ok: | :ok:
-:heavy_check_mark: | 45. sinet_320_op | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 46. squeezenet1.0-12 | 8 | 12 | :ok: | :ok:
-:heavy_check_mark: | 47. super-resolution-10 | 8 | 10 | :ok: | :ok:
-:heavy_check_mark: | 48. tinyyolov2-8 | 8 | 8 | :ok: | :ok:
-:heavy_check_mark: | 49. version-RFB-640 | 8 | 9 | :ok: | :ok:
-:heavy_check_mark: | 50. yolact_edge_mobilenetv2_550x550 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 51. yolact_regnetx_600mf_d2s_31classes_512x512 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 52. yolact_regnetx_800mf_20classes_512x512 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 53. yolo_free_nano_crowdhuman_192x320_post | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 54. yolov7_tiny_head_0.768_post_480x640 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 55. yolox_nano_192x192 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 56. yolox_nano_416x416 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 57. yolox_s | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 58. yolox_x_crowdhuman_mot17_bytetrack | 6 | 11 | :ok: | :ok:
-:heavy_check_mark: | 59. zero_dce_640_dele | 8 | 9 | :ok: | :ok:
-:heavy_check_mark: | 60. zfnet512-12 | 7 | 12 | :ok: | :ok:
+:heavy_check_mark: | 27. imageclassifier | 8 | 10 | :ok: | :ok:
+:heavy_check_mark: | 28. inception-v2-9 | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 29. mnist-12 | 7 | 12 | :ok: | :ok:
+:heavy_check_mark: | 30. mobilenetv2-12 | 8 | 12 | :ok: | :ok:
+:heavy_check_mark: | 31. mosaic-9 | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 32. mosaic_11 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 33. movenet_multipose_lightning_192x256_p6 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 34. nanodet-plus-m_416 | 8 | 10 | :ok: | :ok:
+:heavy_check_mark: | 35. object_tracking_dasiamrpn_kernel_cls1_2021nov | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 36. object_tracking_dasiamrpn_kernel_r1_2021nov | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 37. object_tracking_dasiamrpn_model_2021nov | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 38. pidnet_S_cityscapes_192x320 | 6 | 11 | :ok: | :ok:
+:heavy_check_mark: | 39. qlinear_conv_tensor_test | 8 | 13 | :ok: | :ok:
+:heavy_check_mark: | 40. rcnn-ilsvrc13-9 | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 41. regnet_x_400mf | 8 | 14 | :ok: | :ok:
+:heavy_check_mark: | 42. resnet18-v1-7 | 8 | 8 | :ok: | :ok:
+:heavy_check_mark: | 43. resnet50-v1-12 | 8 | 12 | :ok: | :ok:
+:heavy_check_mark: | 44. resnet50-v2-7 | 4 | 7 | :ok: | :ok:
+:heavy_check_mark: | 45. retinanet-9 | 6 | 9 | :ok: | :ok:
+:heavy_check_mark: | 46. sinet_320_op | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 47. squeezenet1.0-12 | 8 | 12 | :ok: | :ok:
+:heavy_check_mark: | 48. super-resolution-10 | 8 | 10 | :ok: | :ok:
+:heavy_check_mark: | 49. tinyyolov2-8 | 8 | 8 | :ok: | :ok:
+:heavy_check_mark: | 50. version-RFB-640 | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 51. vit-b-32_textual | 8 | 14 | :ok: | :ok:
+:heavy_check_mark: | 52. vit-b-32_visual | 8 | 14 | :ok: | :ok:
+:heavy_check_mark: | 53. yolact_edge_mobilenetv2_550x550 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 54. yolact_regnetx_600mf_d2s_31classes_512x512 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 55. yolact_regnetx_800mf_20classes_512x512 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 56. yolo_free_nano_crowdhuman_192x320_post | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 57. yolov7_tiny_head_0.768_post_480x640 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 58. yolox_nano_192x192 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 59. yolox_nano_416x416 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 60. yolox_s | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 61. yolox_x_crowdhuman_mot17_bytetrack | 6 | 11 | :ok: | :ok:
+:heavy_check_mark: | 62. zero_dce_640_dele | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 63. zfnet512-12 | 7 | 12 | :ok: | :ok:
 
