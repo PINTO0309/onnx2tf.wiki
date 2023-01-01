@@ -1,4 +1,4 @@
-*Report generated at 2022-12-31T15:02:37Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([3812495326](https://github.com/PINTO0309/onnx2tf/actions/runs/3812495326)).*
+*Report generated at 2023-01-01T08:46:05Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([3815944558](https://github.com/PINTO0309/onnx2tf/actions/runs/3815944558)).*
 
 ## Environment
 Package | Version
@@ -6,7 +6,7 @@ Package | Version
 Platform | Linux-5.15.0-1023-azure-x86_64-with-glibc2.2.5
 Python | 3.8.15 (default, Dec  2 2022, 11:48:22)  [GCC 9.4.0]
 onnx | 1.12.0
-onnx2tf | 1.3.8 ([4cb2cb1](https://github.com/PINTO0309/onnx2tf/commit/4cb2cb1575f44e12d03bc0adb6d70b7402b248c0))
+onnx2tf | 1.3.9 ([ac3282c](https://github.com/PINTO0309/onnx2tf/commit/ac3282c4c352dfe0194cad2e74b0a06583b49bf2))
 tensorflow | 2.10.0
 
 ## Summary
@@ -24,56 +24,56 @@ Total | 72
 
 Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 ------ | ----- | -- | ----- | ------------ | -----------------
-:heavy_check_mark: | 1. ResNet101-DUC-12 | 4 | 12 | :ok: | :ok:
-:heavy_check_mark: | 2. age_googlenet | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 3. arcfaceresnet100-8 | 8 | 8 | :ok: | :ok:
-:heavy_check_mark: | 4. baseline_simplified | 8 | 13 | :ok: | :ok:
-:heavy_check_mark: | 5. bvlcalexnet-12 | 8 | 12 | :ok: | :ok:
-:heavy_check_mark: | 6. caffenet-12 | 8 | 12 | :ok: | :ok:
-:heavy_check_mark: | 7. convtranspose_3_1_5_2 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 8. convtranspose_4_5_2_2 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 9. convtranspose_5_5_6_1 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 10. convtranspose_6_5_5_8 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 11. convtranspose_7_1_3_4 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 12. damoyolo_tinynasL20_T_192x192_post | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 13. densenet-12 | 8 | 12 | :ok: | :ok:
-:heavy_check_mark: | 14. detr_demo | 8 | 10 | :ok: | :ok:
-:heavy_check_mark: | 15. digits | 8 | 9 | :ok: | :ok:
-:heavy_check_mark: | 16. efficientformer_l1 | 8 | 9 | :ok: | :ok:
-:heavy_check_mark: | 17. efficientnet-lite4-11_nchw | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 18. effnet_opset11_dynamic_axis | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 19. emotion-ferplus-8_rename | 8 | 8 | :ok: | :ok:
-:heavy_check_mark: | 20. face_detection_yunet_2022mar | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 21. face_recognition_sface_2021dec-act_int8-wt_int8-quantized | 8 | 11 | ValidationError: No Op registered for QLinearMul with domain_version of 11 | :ok:
-:heavy_check_mark: | 22. face_recognition_sface_2021dec | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 23. fastestdet | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 24. fused_conv_clip | 8 | 16 | :ok: | :ok:
-:heavy_check_mark: | 25. fused_conv_hardsigmoid | 8 | 16 | :ok: | :ok:
-:heavy_check_mark: | 26. fused_conv_leakyrelu | 8 | 16 | :ok: | :ok:
-:heavy_check_mark: | 27. fused_conv_relu | 8 | 16 | :ok: | :ok:
-:heavy_check_mark: | 28. fused_conv_sigmoid | 8 | 16 | :ok: | :ok:
-:heavy_check_mark: | 29. fused_conv_tanh | 8 | 16 | :ok: | :ok:
-:heavy_check_mark: | 30. gender_googlenet | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 31. handpose_estimation_mediapipe_2022may | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 32. iat_llie_180x320 | 8 | 12 | :ok: | :ok:
-:heavy_check_mark: | 33. if_p1_11 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 34. if_p2_11 | 6 | 11 | :ok: | :ok:
-:heavy_check_mark: | 35. if_p3_11 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 36. imageclassifier | 8 | 10 | :ok: | :ok:
-:heavy_check_mark: | 37. inception-v2-9 | 8 | 9 | :ok: | :ok:
-:heavy_check_mark: | 38. mnist-12 | 7 | 12 | :ok: | :ok:
-:heavy_check_mark: | 39. mobilenetv2-12 | 8 | 12 | :ok: | :ok:
-:heavy_check_mark: | 40. mosaic-9 | 8 | 9 | :ok: | :ok:
-:heavy_check_mark: | 41. mosaic_11 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 42. movenet_multipose_lightning_192x256_p6 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 43. nanodet-plus-m_416 | 8 | 10 | :ok: | :ok:
-:heavy_check_mark: | 44. object_tracking_dasiamrpn_kernel_cls1_2021nov | 8 | 9 | :ok: | :ok:
-:heavy_check_mark: | 45. object_tracking_dasiamrpn_kernel_r1_2021nov | 8 | 9 | :ok: | :ok:
-:heavy_check_mark: | 46. object_tracking_dasiamrpn_model_2021nov | 8 | 9 | :ok: | :ok:
-:heavy_check_mark: | 47. pidnet_S_cityscapes_192x320 | 6 | 11 | :ok: | :ok:
-:heavy_check_mark: | 48. qlinear_conv_tensor_test | 8 | 13 | :ok: | :ok:
-:heavy_check_mark: | 49. rcnn-ilsvrc13-9 | 8 | 9 | :ok: | :ok:
-:heavy_check_mark: | 50. regnet_x_400mf | 8 | 14 | :ok: | :ok:
+:heavy_check_mark: | 1. age_googlenet | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 2. arcfaceresnet100-8 | 8 | 8 | :ok: | :ok:
+:heavy_check_mark: | 3. baseline_simplified | 8 | 13 | :ok: | :ok:
+:heavy_check_mark: | 4. bvlcalexnet-12 | 8 | 12 | :ok: | :ok:
+:heavy_check_mark: | 5. caffenet-12 | 8 | 12 | :ok: | :ok:
+:heavy_check_mark: | 6. convtranspose_3_1_5_2 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 7. convtranspose_4_5_2_2 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 8. convtranspose_5_5_6_1 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 9. convtranspose_6_5_5_8 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 10. convtranspose_7_1_3_4 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 11. damoyolo_tinynasL20_T_192x192_post | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 12. densenet-12 | 8 | 12 | :ok: | :ok:
+:heavy_check_mark: | 13. detr_demo | 8 | 10 | :ok: | :ok:
+:heavy_check_mark: | 14. digits | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 15. efficientformer_l1 | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 16. efficientnet-lite4-11_nchw | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 17. effnet_opset11_dynamic_axis | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 18. emotion-ferplus-8_rename | 8 | 8 | :ok: | :ok:
+:heavy_check_mark: | 19. face_detection_yunet_2022mar | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 20. face_recognition_sface_2021dec-act_int8-wt_int8-quantized | 8 | 11 | ValidationError: No Op registered for QLinearMul with domain_version of 11 | :ok:
+:heavy_check_mark: | 21. face_recognition_sface_2021dec | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 22. fastestdet | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 23. fused_conv_clip | 8 | 16 | :ok: | :ok:
+:heavy_check_mark: | 24. fused_conv_hardsigmoid | 8 | 16 | :ok: | :ok:
+:heavy_check_mark: | 25. fused_conv_leakyrelu | 8 | 16 | :ok: | :ok:
+:heavy_check_mark: | 26. fused_conv_relu | 8 | 16 | :ok: | :ok:
+:heavy_check_mark: | 27. fused_conv_sigmoid | 8 | 16 | :ok: | :ok:
+:heavy_check_mark: | 28. fused_conv_tanh | 8 | 16 | :ok: | :ok:
+:heavy_check_mark: | 29. gender_googlenet | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 30. handpose_estimation_mediapipe_2022may | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 31. iat_llie_180x320 | 8 | 12 | :ok: | :ok:
+:heavy_check_mark: | 32. if_p1_11 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 33. if_p2_11 | 6 | 11 | :ok: | :ok:
+:heavy_check_mark: | 34. if_p3_11 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 35. imageclassifier | 8 | 10 | :ok: | :ok:
+:heavy_check_mark: | 36. inception-v2-9 | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 37. mnist-12 | 7 | 12 | :ok: | :ok:
+:heavy_check_mark: | 38. mobilenetv2-12 | 8 | 12 | :ok: | :ok:
+:heavy_check_mark: | 39. mosaic-9 | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 40. mosaic_11 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 41. movenet_multipose_lightning_192x256_p6 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 42. nanodet-plus-m_416 | 8 | 10 | :ok: | :ok:
+:heavy_check_mark: | 43. object_tracking_dasiamrpn_kernel_cls1_2021nov | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 44. object_tracking_dasiamrpn_kernel_r1_2021nov | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 45. object_tracking_dasiamrpn_model_2021nov | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 46. pidnet_S_cityscapes_192x320 | 6 | 11 | :ok: | :ok:
+:heavy_check_mark: | 47. qlinear_conv_tensor_test | 8 | 13 | :ok: | :ok:
+:heavy_check_mark: | 48. rcnn-ilsvrc13-9 | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 49. regnet_x_400mf | 8 | 14 | :ok: | :ok:
+:heavy_check_mark: | 50. resnet101-duc-12 | 4 | 12 | :ok: | :ok:
 :heavy_check_mark: | 51. resnet18-v1-7 | 8 | 8 | :ok: | :ok:
 :heavy_check_mark: | 52. resnet50-v1-12 | 8 | 12 | :ok: | :ok:
 :heavy_check_mark: | 53. resnet50-v2-7 | 4 | 7 | :ok: | :ok:
