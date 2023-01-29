@@ -1,4 +1,4 @@
-*Report generated at 2023-01-29T07:39:13Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([4035536533](https://github.com/PINTO0309/onnx2tf/actions/runs/4035536533)).*
+*Report generated at 2023-01-29T16:45:53Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([4037505636](https://github.com/PINTO0309/onnx2tf/actions/runs/4037505636)).*
 
 ## Environment
 Package | Version
@@ -6,7 +6,7 @@ Package | Version
 Platform | Linux-5.15.0-1031-azure-x86_64-with-glibc2.2.5
 Python | 3.8.16 (default, Jan 11 2023, 00:29:55)  [GCC 9.4.0]
 onnx | 1.12.0
-onnx2tf | 1.5.34 ([c1a891a](https://github.com/PINTO0309/onnx2tf/commit/c1a891afa409cad361c251a6130bcbc9309d1bcf))
+onnx2tf | 1.5.35 ([b98eb34](https://github.com/PINTO0309/onnx2tf/commit/b98eb34169af4653ddfb7f88b5c72808608c3c99))
 tensorflow | 2.10.0
 
 ## Summary
@@ -84,7 +84,7 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 58. resnet50-v2-7 | 4 | 7 | :ok: | :ok:
 :heavy_check_mark: | 59. retinanet-9 | 6 | 9 | :ok: | :ok:
 :heavy_check_mark: | 60. sinet_320_op | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 61. squeezenet1.0-12 | 8 | 12 | :ok: | :ok:
+:heavy_check_mark: | 61. squeezenet1.0-12 | 7 | 12 | :ok: | :ok:
 :heavy_check_mark: | 62. super-resolution-10 | 8 | 10 | :ok: | :ok:
 :heavy_check_mark: | 63. swinir-m_64x64_12 | 7 | 12 | :ok: | :ok:
 :heavy_check_mark: | 64. tinyyolov2-8 | 8 | 8 | :ok: | :ok:
