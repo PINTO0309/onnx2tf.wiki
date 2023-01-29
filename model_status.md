@@ -1,4 +1,4 @@
-*Report generated at 2023-01-29T16:45:53Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([4037505636](https://github.com/PINTO0309/onnx2tf/actions/runs/4037505636)).*
+*Report generated at 2023-01-29T19:49:26Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([4038169772](https://github.com/PINTO0309/onnx2tf/actions/runs/4038169772)).*
 
 ## Environment
 Package | Version
@@ -6,16 +6,16 @@ Package | Version
 Platform | Linux-5.15.0-1031-azure-x86_64-with-glibc2.2.5
 Python | 3.8.16 (default, Jan 11 2023, 00:29:55)  [GCC 9.4.0]
 onnx | 1.12.0
-onnx2tf | 1.5.35 ([b98eb34](https://github.com/PINTO0309/onnx2tf/commit/b98eb34169af4653ddfb7f88b5c72808608c3c99))
+onnx2tf | 1.5.36 ([9a98335](https://github.com/PINTO0309/onnx2tf/commit/9a98335f9058f8cd14b2a15c165ef4c2d14c3001))
 tensorflow | 2.10.0
 
 ## Summary
 Value | Count
 ---- | -----
 Total | 80
-:heavy_check_mark: Passed | 70
+:heavy_check_mark: Passed | 80
 :warning: Limitation | 0
-:x: Failed | 10
+:x: Failed | 0
 :heavy_minus_sign: Skipped | 0
 
 ## Details
@@ -25,7 +25,7 @@ Total | 80
 Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 ------ | ----- | -- | ----- | ------------ | -----------------
 :heavy_check_mark: | 1. age_googlenet | 8 | 11 | :ok: | :ok:
-:x: | 2. alike_t_opset11_192x320 | 8 | 11 | :ok: | RuntimeException: [ONNXRuntimeError] : 6 : RUNTIME_EXCEPTION : Non-zero status code returned while running Reshape node. Name:'/dkd/Reshape_16' Status Message: /onnxruntime_src/onnxruntime/core/providers/cpu/tensor/reshape_helper.h:26 onnxruntime::ReshapeHelper::ReshapeHelper(const onnxruntime::TensorShape&, onnxruntime::TensorShapeVector&, bool) i < input_shape.NumDimensions() was false. The dimension with value zero exceeds the dimension size of the input tensor.
+:heavy_check_mark: | 2. alike_t_opset11_192x320 | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 3. arcfaceresnet100-8 | 8 | 8 | :ok: | :ok:
 :heavy_check_mark: | 4. baseline_simplified | 8 | 13 | :ok: | :ok:
 :heavy_check_mark: | 5. bvlcalexnet-12 | 8 | 12 | :ok: | :ok:
@@ -49,21 +49,21 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 23. face_recognition_sface_2021dec | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 24. faster_rcnn-10 | 8 | 10 | :ok: | :ok:
 :heavy_check_mark: | 25. fastestdet | 8 | 11 | :ok: | :ok:
-:x: | 26. fused_conv_clip | 8 | 16 | :ok: | InvalidGraph: [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. In Node, ("FusedConv_0", FusedConv, "", -1) : ("input": tensor(float),"fc1w": tensor(float),"fc1b": tensor(float),) -> ("fc1_output": tensor(float),) , Error No Op registered for FusedConv with domain_version of 16
-:x: | 27. fused_conv_hardsigmoid | 8 | 16 | :ok: | InvalidGraph: [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. In Node, ("FusedConv_0", FusedConv, "", -1) : ("input": tensor(float),"fc1w": tensor(float),"fc1b": tensor(float),) -> ("fc1_output": tensor(float),) , Error No Op registered for FusedConv with domain_version of 16
-:x: | 28. fused_conv_leakyrelu | 8 | 16 | :ok: | InvalidGraph: [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. In Node, ("FusedConv_0", FusedConv, "", -1) : ("input": tensor(float),"fc1w": tensor(float),"fc1b": tensor(float),) -> ("fc1_output": tensor(float),) , Error No Op registered for FusedConv with domain_version of 16
-:x: | 29. fused_conv_relu | 8 | 16 | :ok: | InvalidGraph: [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. In Node, ("FusedConv_0", FusedConv, "", -1) : ("input": tensor(float),"fc1w": tensor(float),"fc1b": tensor(float),) -> ("fc1_output": tensor(float),) , Error No Op registered for FusedConv with domain_version of 16
-:x: | 30. fused_conv_sigmoid | 8 | 16 | :ok: | InvalidGraph: [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. In Node, ("FusedConv_0", FusedConv, "", -1) : ("input": tensor(float),"fc1w": tensor(float),"fc1b": tensor(float),) -> ("fc1_output": tensor(float),) , Error No Op registered for FusedConv with domain_version of 16
-:x: | 31. fused_conv_tanh | 8 | 16 | :ok: | InvalidGraph: [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. In Node, ("FusedConv_0", FusedConv, "", -1) : ("input": tensor(float),"fc1w": tensor(float),"fc1b": tensor(float),) -> ("fc1_output": tensor(float),) , Error No Op registered for FusedConv with domain_version of 16
+:heavy_check_mark: | 26. fused_conv_clip | 8 | 16 | :ok: | :ok:
+:heavy_check_mark: | 27. fused_conv_hardsigmoid | 8 | 16 | :ok: | :ok:
+:heavy_check_mark: | 28. fused_conv_leakyrelu | 8 | 16 | :ok: | :ok:
+:heavy_check_mark: | 29. fused_conv_relu | 8 | 16 | :ok: | :ok:
+:heavy_check_mark: | 30. fused_conv_sigmoid | 8 | 16 | :ok: | :ok:
+:heavy_check_mark: | 31. fused_conv_tanh | 8 | 16 | :ok: | :ok:
 :heavy_check_mark: | 32. gender_googlenet | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 33. handpose_estimation_mediapipe_2022may | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 34. iat_llie_180x320 | 8 | 12 | :ok: | :ok:
-:x: | 35. if_p1_11 | 8 | 11 | :ok: | Please fix either the inputs or the model.
-:x: | 36. if_p2_11 | 6 | 11 | :ok: | OnnxGraphSurgeonException: Graph input and output tensors must include dtype information. Please set the dtype attribute for: Variable (/SequenceConstruct_output_0): (shape=None, dtype=None)
+:heavy_check_mark: | 35. if_p1_11 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 36. if_p2_11 | 6 | 11 | :ok: | :ok:
 :heavy_check_mark: | 37. if_p3_11 | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 38. imageclassifier | 8 | 10 | :ok: | :ok:
 :heavy_check_mark: | 39. inception-v2-9 | 8 | 9 | :ok: | :ok:
-:x: | 40. inverse11 | 8 | 11 | :ok: | InvalidGraph: [ONNXRuntimeError] : 10 : INVALID_GRAPH : This is an invalid model. In Node, ("Inverse_0", Inverse, "", -1) : ("resize11_output": tensor(float),) -> ("inverse11_output": tensor(float),) , Error No Op registered for Inverse with domain_version of 11
+:heavy_check_mark: | 40. inverse11 | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 41. mnist-12 | 7 | 12 | :ok: | :ok:
 :heavy_check_mark: | 42. mobilenetv2-12 | 8 | 12 | :ok: | :ok:
 :heavy_check_mark: | 43. mosaic-9 | 8 | 9 | :ok: | :ok:
