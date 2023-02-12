@@ -1,4 +1,4 @@
-*Report generated at 2023-02-11T14:12:01Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([4151475378](https://github.com/PINTO0309/onnx2tf/actions/runs/4151475378)).*
+*Report generated at 2023-02-12T03:14:28Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([4154116905](https://github.com/PINTO0309/onnx2tf/actions/runs/4154116905)).*
 
 ## Environment
 Package | Version
@@ -6,16 +6,16 @@ Package | Version
 Platform | Linux-5.15.0-1031-azure-x86_64-with-glibc2.2.5
 Python | 3.8.16 (default, Jan 11 2023, 00:29:55)  [GCC 9.4.0]
 onnx | 1.12.0
-onnx2tf | 1.7.0 ([53c32a5](https://github.com/PINTO0309/onnx2tf/commit/53c32a5843ec1a52e1f1435f962c27f77ca3e382))
+onnx2tf | 1.7.0 ([1987988](https://github.com/PINTO0309/onnx2tf/commit/1987988101fc21c2691b675f0f2efac93bab772f))
 tensorflow | 2.10.0
 
 ## Summary
 Value | Count
 ---- | -----
 Total | 82
-:heavy_check_mark: Passed | 82
+:heavy_check_mark: Passed | 77
 :warning: Limitation | 0
-:x: Failed | 0
+:x: Failed | 5
 :heavy_minus_sign: Skipped | 0
 
 ## Details
@@ -40,10 +40,10 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 14. densenet-12 | 8 | 12 | :ok: | :ok:
 :heavy_check_mark: | 15. depth_to_spase_17 | 8 | 17 | :ok: | :ok:
 :heavy_check_mark: | 16. detr_demo | 8 | 10 | :ok: | :ok:
-:heavy_check_mark: | 17. digits | 8 | 9 | :ok: | :ok:
-:heavy_check_mark: | 18. efficientdet_lite2_detection_1 | 8 | 12 | :ok: | :ok:
+:x: | 17. digits | 8 | 9 | :ok: | • mask=None
+:x: | 18. efficientdet_lite2_detection_1 | 8 | 12 | :ok: | • mask=None
 :heavy_check_mark: | 19. efficientformer_l1 | 8 | 9 | :ok: | :ok:
-:heavy_check_mark: | 20. efficientnet-lite4-11_nchw | 8 | 11 | :ok: | :ok:
+:x: | 20. efficientnet-lite4-11_nchw | 8 | 11 | :ok: | • mask=None
 :heavy_check_mark: | 21. effnet_opset11_dynamic_axis | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 22. emotion-ferplus-8_rename | 8 | 8 | :ok: | :ok:
 :heavy_check_mark: | 23. face_detection_yunet_2022mar | 8 | 11 | :ok: | :ok:
@@ -94,8 +94,8 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 68. vit-b-32_textual | 8 | 14 | :ok: | :ok:
 :heavy_check_mark: | 69. vit-b-32_visual | 8 | 14 | :ok: | :ok:
 :heavy_check_mark: | 70. yolact_edge_mobilenetv2_550x550 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 71. yolact_regnetx_600mf_d2s_31classes_512x512 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 72. yolact_regnetx_800mf_20classes_512x512 | 8 | 11 | :ok: | :ok:
+:x: | 71. yolact_regnetx_600mf_d2s_31classes_512x512 | 8 | 11 | :ok: | KeyError: '976'
+:x: | 72. yolact_regnetx_800mf_20classes_512x512 | 8 | 11 | :ok: | KeyError: '976'
 :heavy_check_mark: | 73. yolo_free_nano_crowdhuman_192x320_post | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 74. yolov7_tiny_head_0.768_post_480x640 | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 75. yolov8n-seg | 8 | 11 | :ok: | :ok:
