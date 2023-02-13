@@ -1,4 +1,4 @@
-*Report generated at 2023-02-13T11:58:21Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([4157035659](https://github.com/PINTO0309/onnx2tf/actions/runs/4157035659)).*
+*Report generated at 2023-02-13T12:53:22Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([4163412409](https://github.com/PINTO0309/onnx2tf/actions/runs/4163412409)).*
 
 ## Environment
 Package | Version
@@ -6,16 +6,16 @@ Package | Version
 Platform | Linux-5.15.0-1031-azure-x86_64-with-glibc2.2.5
 Python | 3.8.16 (default, Jan 11 2023, 00:29:55)  [GCC 9.4.0]
 onnx | 1.12.0
-onnx2tf | 1.7.0 ([237b714](https://github.com/PINTO0309/onnx2tf/commit/237b71404e5998daef94ee868dbbc70fda3490ff))
+onnx2tf | 1.6.7 ([bfe4dee](https://github.com/PINTO0309/onnx2tf/commit/bfe4dee9b2bebf7ff11de075044908b659854668))
 tensorflow | 2.10.0
 
 ## Summary
 Value | Count
 ---- | -----
-Total | 75
-:heavy_check_mark: Passed | 70
+Total | 74
+:heavy_check_mark: Passed | 74
 :warning: Limitation | 0
-:x: Failed | 5
+:x: Failed | 0
 :heavy_minus_sign: Skipped | 0
 
 ## Details
@@ -39,10 +39,10 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 13. densenet-12 | 8 | 12 | :ok: | :ok:
 :heavy_check_mark: | 14. depth_to_spase_17 | 8 | 17 | :ok: | :ok:
 :heavy_check_mark: | 15. detr_demo | 8 | 10 | :ok: | :ok:
-:x: | 16. digits | 8 | 9 | :ok: | • mask=None
-:x: | 17. efficientdet_lite2_detection_1 | 8 | 12 | :ok: | • mask=None
+:heavy_check_mark: | 16. digits | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 17. efficientdet_lite2_detection_1 | 8 | 12 | :ok: | :ok:
 :heavy_check_mark: | 18. efficientformer_l1 | 8 | 9 | :ok: | :ok:
-:x: | 19. efficientnet-lite4-11_nchw | 8 | 11 | :ok: | • mask=None
+:heavy_check_mark: | 19. efficientnet-lite4-11_nchw | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 20. effnet_opset11_dynamic_axis | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 21. emotion-ferplus-8_rename | 8 | 8 | :ok: | :ok:
 :heavy_check_mark: | 22. face_detection_yunet_2022mar | 8 | 11 | :ok: | :ok:
@@ -78,25 +78,24 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 52. ppmattingv2_stdc1_human_480x640 | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 53. qlinear_conv_tensor_test | 8 | 13 | :ok: | :ok:
 :heavy_check_mark: | 54. regnet_x_400mf | 8 | 14 | :ok: | :ok:
-:heavy_check_mark: | 55. resnet101-duc-12 | 4 | 12 | :ok: | :ok:
-:heavy_check_mark: | 56. resnet18-v1-7 | 8 | 8 | :ok: | :ok:
-:heavy_check_mark: | 57. resnet50-v1-12 | 8 | 12 | :ok: | :ok:
-:heavy_check_mark: | 58. resnet50-v2-7 | 4 | 7 | :ok: | :ok:
-:heavy_check_mark: | 59. sinet_320_op | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 60. squeezenet1.0-12 | 7 | 12 | :ok: | :ok:
-:heavy_check_mark: | 61. super-resolution-10 | 8 | 10 | :ok: | :ok:
-:heavy_check_mark: | 62. swinir-m_64x64_12 | 7 | 12 | :ok: | :ok:
-:heavy_check_mark: | 63. tinyyolov2-8 | 8 | 8 | :ok: | :ok:
-:heavy_check_mark: | 64. version-RFB-640 | 8 | 9 | :ok: | :ok:
-:heavy_check_mark: | 65. yolact_edge_mobilenetv2_550x550 | 8 | 11 | :ok: | :ok:
-:x: | 66. yolact_regnetx_600mf_d2s_31classes_512x512 | 8 | 11 | :ok: | KeyError: '976'
-:x: | 67. yolact_regnetx_800mf_20classes_512x512 | 8 | 11 | :ok: | KeyError: '976'
-:heavy_check_mark: | 68. yolo_free_nano_crowdhuman_192x320_post | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 69. yolov7_tiny_head_0.768_post_480x640 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 70. yolov8n-seg | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 71. yolov8n | 6 | 11 | :ok: | :ok:
-:heavy_check_mark: | 72. yolox_nano_192x192 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 73. yolox_nano_416x416 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 74. yolox_s | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 75. zero_dce_640_dele | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 55. resnet18-v1-7 | 8 | 8 | :ok: | :ok:
+:heavy_check_mark: | 56. resnet50-v1-12 | 8 | 12 | :ok: | :ok:
+:heavy_check_mark: | 57. resnet50-v2-7 | 4 | 7 | :ok: | :ok:
+:heavy_check_mark: | 58. sinet_320_op | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 59. squeezenet1.0-12 | 7 | 12 | :ok: | :ok:
+:heavy_check_mark: | 60. super-resolution-10 | 8 | 10 | :ok: | :ok:
+:heavy_check_mark: | 61. swinir-m_64x64_12 | 7 | 12 | :ok: | :ok:
+:heavy_check_mark: | 62. tinyyolov2-8 | 8 | 8 | :ok: | :ok:
+:heavy_check_mark: | 63. version-RFB-640 | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 64. yolact_edge_mobilenetv2_550x550 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 65. yolact_regnetx_600mf_d2s_31classes_512x512 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 66. yolact_regnetx_800mf_20classes_512x512 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 67. yolo_free_nano_crowdhuman_192x320_post | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 68. yolov7_tiny_head_0.768_post_480x640 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 69. yolov8n-seg | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 70. yolov8n | 6 | 11 | :ok: | :ok:
+:heavy_check_mark: | 71. yolox_nano_192x192 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 72. yolox_nano_416x416 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 73. yolox_s | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 74. zero_dce_640_dele | 8 | 9 | :ok: | :ok:
 
