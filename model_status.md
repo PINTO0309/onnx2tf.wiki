@@ -1,4 +1,4 @@
-*Report generated at 2023-04-23T17:43:34Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([4779535815](https://github.com/PINTO0309/onnx2tf/actions/runs/4779535815)).*
+*Report generated at 2023-04-26T02:55:40Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([4804226992](https://github.com/PINTO0309/onnx2tf/actions/runs/4804226992)).*
 
 ## Environment
 Package | Version
@@ -6,16 +6,16 @@ Package | Version
 Platform | Linux-5.15.0-1035-azure-x86_64-with-glibc2.2.5
 Python | 3.8.16 (default, Jan 11 2023, 00:29:55)  [GCC 9.4.0]
 onnx | 1.13.1
-onnx2tf | 1.9.12 ([8683d0e](https://github.com/PINTO0309/onnx2tf/commit/8683d0e4001e5100fa899ac7bdffcd13af11de12))
+onnx2tf | 1.9.13 ([6d6acc1](https://github.com/PINTO0309/onnx2tf/commit/6d6acc1cdec554940fe290c1b6952e75f884a048))
 tensorflow | 2.12.0
 
 ## Summary
 Value | Count
 ---- | -----
 Total | 79
-:heavy_check_mark: Passed | 79
+:heavy_check_mark: Passed | 78
 :warning: Limitation | 0
-:x: Failed | 0
+:x: Failed | 1
 :heavy_minus_sign: Skipped | 0
 
 ## Details
@@ -61,7 +61,7 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 35. htnet_1x17x2_without_norm | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 36. iat_llie_180x320 | 8 | 12 | :ok: | :ok:
 :heavy_check_mark: | 37. if_p1_11 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 38. if_p2_11 | 6 | 11 | :ok: | :ok:
+:x: | 38. if_p2_11 | 6 | 11 | :ok: | OnnxGraphSurgeonException: Graph input and output tensors must include dtype information. Please set the dtype attribute for: Variable (/SequenceConstruct_output_0): (shape=None, dtype=None)
 :heavy_check_mark: | 39. if_p3_11 | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 40. imageclassifier | 8 | 10 | :ok: | :ok:
 :heavy_check_mark: | 41. inception-v2-9 | 8 | 9 | :ok: | :ok:
