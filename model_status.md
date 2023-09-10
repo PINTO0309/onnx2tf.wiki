@@ -1,4 +1,4 @@
-*Report generated at 2023-09-09T19:31:26Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([6132428867](https://github.com/PINTO0309/onnx2tf/actions/runs/6132428867)).*
+*Report generated at 2023-09-10T12:32:02Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([6136541047](https://github.com/PINTO0309/onnx2tf/actions/runs/6136541047)).*
 
 ## Environment
 Package | Version
@@ -6,14 +6,14 @@ Package | Version
 Platform | Linux-5.15.0-1041-azure-x86_64-with-glibc2.34
 Python | 3.8.18 (default, Aug 28 2023, 08:27:22)  [GCC 11.4.0]
 onnx | 1.14.0
-onnx2tf | 1.16.18 ([9a43f6b](https://github.com/PINTO0309/onnx2tf/commit/9a43f6b463ccb4b8a2744178a9f1fbfe40e41054))
+onnx2tf | 1.16.19 ([7742c99](https://github.com/PINTO0309/onnx2tf/commit/7742c99e6d6ed4b07db7b8646533da37baabf199))
 tensorflow | 2.13.0
 
 ## Summary
 Value | Count
 ---- | -----
-Total | 85
-:heavy_check_mark: Passed | 85
+Total | 86
+:heavy_check_mark: Passed | 86
 :warning: Limitation | 0
 :x: Failed | 0
 :heavy_minus_sign: Skipped | 0
@@ -93,20 +93,21 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 67. sinet_320_op | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 68. squeezenet1.0-12 | 7 | 12 | :ok: | :ok:
 :heavy_check_mark: | 69. super-resolution-10 | 8 | 10 | :ok: | :ok:
-:heavy_check_mark: | 70. swinir-m_64x64_12 | 7 | 12 | :ok: | :ok:
-:heavy_check_mark: | 71. text_recognition_CRNN_EN_2021sep | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 72. text_recognition_CRNN_EN_2023feb_fp16 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 73. tinyyolov2-8 | 8 | 8 | :ok: | :ok:
-:heavy_check_mark: | 74. version-RFB-640 | 8 | 9 | :ok: | :ok:
-:heavy_check_mark: | 75. yolact_edge_mobilenetv2_550x550 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 76. yolact_regnetx_600mf_d2s_31classes_512x512 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 77. yolact_regnetx_800mf_20classes_512x512 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 78. yolo_free_nano_crowdhuman_192x320_post | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 79. yolov7_tiny_head_0.768_post_480x640 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 80. yolov8n-seg | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 81. yolov8n | 6 | 11 | :ok: | :ok:
-:heavy_check_mark: | 82. yolox_nano_192x192 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 83. yolox_nano_416x416 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 84. yolox_s | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 85. zero_dce_640_dele | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 70. superpoint | 9 | 16 | :ok: | :ok:
+:heavy_check_mark: | 71. swinir-m_64x64_12 | 7 | 12 | :ok: | :ok:
+:heavy_check_mark: | 72. text_recognition_CRNN_EN_2021sep | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 73. text_recognition_CRNN_EN_2023feb_fp16 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 74. tinyyolov2-8 | 8 | 8 | :ok: | :ok:
+:heavy_check_mark: | 75. version-RFB-640 | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 76. yolact_edge_mobilenetv2_550x550 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 77. yolact_regnetx_600mf_d2s_31classes_512x512 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 78. yolact_regnetx_800mf_20classes_512x512 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 79. yolo_free_nano_crowdhuman_192x320_post | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 80. yolov7_tiny_head_0.768_post_480x640 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 81. yolov8n-seg | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 82. yolov8n | 6 | 11 | :ok: | :ok:
+:heavy_check_mark: | 83. yolox_nano_192x192 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 84. yolox_nano_416x416 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 85. yolox_s | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 86. zero_dce_640_dele | 8 | 9 | :ok: | :ok:
 
