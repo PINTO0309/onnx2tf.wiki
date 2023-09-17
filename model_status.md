@@ -1,4 +1,4 @@
-*Report generated at 2023-09-16T15:57:42Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([6207904230](https://github.com/PINTO0309/onnx2tf/actions/runs/6207904230)).*
+*Report generated at 2023-09-17T06:43:33Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([6211540700](https://github.com/PINTO0309/onnx2tf/actions/runs/6211540700)).*
 
 ## Environment
 Package | Version
@@ -6,14 +6,14 @@ Package | Version
 Platform | Linux-6.2.0-1011-azure-x86_64-with-glibc2.34
 Python | 3.8.18 (default, Aug 28 2023, 08:27:22)  [GCC 11.4.0]
 onnx | 1.14.0
-onnx2tf | 1.16.27 ([a6dd170](https://github.com/PINTO0309/onnx2tf/commit/a6dd1704237a6db9bf9df2a60416a32cf4d13117))
+onnx2tf | 1.16.28 ([14aed16](https://github.com/PINTO0309/onnx2tf/commit/14aed16ba878c83688fe317ed4fda90a0d1c8e27))
 tensorflow | 2.13.0
 
 ## Summary
 Value | Count
 ---- | -----
-Total | 86
-:heavy_check_mark: Passed | 86
+Total | 84
+:heavy_check_mark: Passed | 84
 :warning: Limitation | 0
 :x: Failed | 0
 :heavy_minus_sign: Skipped | 0
@@ -104,10 +104,8 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 78. yolact_regnetx_800mf_20classes_512x512 | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 79. yolo_free_nano_crowdhuman_192x320_post | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 80. yolov7_tiny_head_0.768_post_480x640 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 81. yolov8n-seg | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 82. yolov8n | 6 | 11 | :ok: | :ok:
-:heavy_check_mark: | 83. yolox_nano_192x192 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 84. yolox_nano_416x416 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 85. yolox_s | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 86. zero_dce_640_dele | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 81. yolox_nano_192x192 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 82. yolox_nano_416x416 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 83. yolox_s | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 84. zero_dce_640_dele | 8 | 9 | :ok: | :ok:
 
