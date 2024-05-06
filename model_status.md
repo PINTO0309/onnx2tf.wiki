@@ -1,4 +1,4 @@
-*Report generated at 2024-05-05T16:40:27Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([8959449559](https://github.com/PINTO0309/onnx2tf/actions/runs/8959449559)).*
+*Report generated at 2024-05-06T04:13:04Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([8963639510](https://github.com/PINTO0309/onnx2tf/actions/runs/8963639510)).*
 
 ## Environment
 Package | Version
@@ -6,14 +6,14 @@ Package | Version
 Platform | Linux-6.5.0-1018-azure-x86_64-with-glibc2.35
 Python | 3.10.14 (main, Mar 20 2024, 15:15:25) [GCC 11.4.0]
 onnx | 1.15.0
-onnx2tf | 1.20.8 ([16506cc](https://github.com/PINTO0309/onnx2tf/commit/16506cc1d622895ea6aee861ec07e1c1e19774e4))
+onnx2tf | 1.20.9 ([864374d](https://github.com/PINTO0309/onnx2tf/commit/864374df55ec1a70faf419fc22f5a6555a6fef5e))
 tensorflow | 2.16.1
 
 ## Summary
 Value | Count
 ---- | -----
-Total | 87
-:heavy_check_mark: Passed | 87
+Total | 88
+:heavy_check_mark: Passed | 88
 :warning: Limitation | 0
 :x: Failed | 0
 :heavy_minus_sign: Skipped | 0
@@ -83,32 +83,33 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 57. object_tracking_dasiamrpn_kernel_cls1_2021nov | 8 | 9 | :ok: | :ok:
 :heavy_check_mark: | 58. object_tracking_dasiamrpn_kernel_r1_2021nov | 8 | 9 | :ok: | :ok:
 :heavy_check_mark: | 59. object_tracking_dasiamrpn_model_2021nov | 8 | 9 | :ok: | :ok:
-:heavy_check_mark: | 60. padsConv | 8 | 12 | :ok: | :ok:
-:heavy_check_mark: | 61. pidnet_S_cityscapes_192x320 | 6 | 11 | :ok: | :ok:
-:heavy_check_mark: | 62. ppmattingv2_stdc1_human_480x640 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 63. prelu_pattern | 9 | 9 | :ok: | :ok:
-:heavy_check_mark: | 64. qlinear_conv_tensor_test | 8 | 13 | :ok: | :ok:
-:heavy_check_mark: | 65. regnet_x_400mf | 8 | 14 | :ok: | :ok:
-:heavy_check_mark: | 66. resnet18-v1-7 | 8 | 8 | :ok: | :ok:
-:heavy_check_mark: | 67. resnet50-v1-12 | 8 | 12 | :ok: | :ok:
-:heavy_check_mark: | 68. resnet50-v2-7 | 4 | 7 | :ok: | :ok:
-:heavy_check_mark: | 69. scatternd_pattern | 9 | 11 | :ok: | :ok:
-:heavy_check_mark: | 70. sinet_320_op | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 71. squeezenet1.0-12 | 7 | 12 | :ok: | :ok:
-:heavy_check_mark: | 72. super-resolution-10 | 8 | 10 | :ok: | :ok:
-:heavy_check_mark: | 73. superpoint | 9 | 16 | :ok: | :ok:
-:heavy_check_mark: | 74. swinir-m_64x64_12 | 7 | 12 | :ok: | :ok:
-:heavy_check_mark: | 75. text_recognition_CRNN_EN_2021sep | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 76. text_recognition_CRNN_EN_2023feb_fp16 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 77. tinyyolov2-8 | 8 | 8 | :ok: | :ok:
-:heavy_check_mark: | 78. version-RFB-640 | 8 | 9 | :ok: | :ok:
-:heavy_check_mark: | 79. yolact_edge_mobilenetv2_550x550 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 80. yolact_regnetx_600mf_d2s_31classes_512x512 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 81. yolact_regnetx_800mf_20classes_512x512 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 82. yolo_free_nano_crowdhuman_192x320_post | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 83. yolov7_tiny_head_0.768_post_480x640 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 84. yolox_nano_192x192 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 85. yolox_nano_416x416 | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 86. yolox_s | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 87. zero_dce_640_dele | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 60. paddlepaddle_26_ocr | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 61. padsConv | 8 | 12 | :ok: | :ok:
+:heavy_check_mark: | 62. pidnet_S_cityscapes_192x320 | 6 | 11 | :ok: | :ok:
+:heavy_check_mark: | 63. ppmattingv2_stdc1_human_480x640 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 64. prelu_pattern | 9 | 9 | :ok: | :ok:
+:heavy_check_mark: | 65. qlinear_conv_tensor_test | 8 | 13 | :ok: | :ok:
+:heavy_check_mark: | 66. regnet_x_400mf | 8 | 14 | :ok: | :ok:
+:heavy_check_mark: | 67. resnet18-v1-7 | 8 | 8 | :ok: | :ok:
+:heavy_check_mark: | 68. resnet50-v1-12 | 8 | 12 | :ok: | :ok:
+:heavy_check_mark: | 69. resnet50-v2-7 | 4 | 7 | :ok: | :ok:
+:heavy_check_mark: | 70. scatternd_pattern | 9 | 11 | :ok: | :ok:
+:heavy_check_mark: | 71. sinet_320_op | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 72. squeezenet1.0-12 | 7 | 12 | :ok: | :ok:
+:heavy_check_mark: | 73. super-resolution-10 | 8 | 10 | :ok: | :ok:
+:heavy_check_mark: | 74. superpoint | 9 | 16 | :ok: | :ok:
+:heavy_check_mark: | 75. swinir-m_64x64_12 | 7 | 12 | :ok: | :ok:
+:heavy_check_mark: | 76. text_recognition_CRNN_EN_2021sep | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 77. text_recognition_CRNN_EN_2023feb_fp16 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 78. tinyyolov2-8 | 8 | 8 | :ok: | :ok:
+:heavy_check_mark: | 79. version-RFB-640 | 8 | 9 | :ok: | :ok:
+:heavy_check_mark: | 80. yolact_edge_mobilenetv2_550x550 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 81. yolact_regnetx_600mf_d2s_31classes_512x512 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 82. yolact_regnetx_800mf_20classes_512x512 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 83. yolo_free_nano_crowdhuman_192x320_post | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 84. yolov7_tiny_head_0.768_post_480x640 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 85. yolox_nano_192x192 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 86. yolox_nano_416x416 | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 87. yolox_s | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 88. zero_dce_640_dele | 8 | 9 | :ok: | :ok:
 
