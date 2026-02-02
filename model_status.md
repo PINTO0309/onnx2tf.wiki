@@ -1,4 +1,4 @@
-*Report generated at 2026-02-01T15:17:54Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([21564993544](https://github.com/PINTO0309/onnx2tf/actions/runs/21564993544)).*
+*Report generated at 2026-02-02T11:41:48Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([21588113781](https://github.com/PINTO0309/onnx2tf/actions/runs/21588113781)).*
 
 ## Environment
 Package | Version
@@ -6,16 +6,16 @@ Package | Version
 Platform | Linux-6.11.0-1018-azure-x86_64-with-glibc2.39
 Python | 3.10.19 (main, Oct 10 2025, 01:01:37) [GCC 13.3.0]
 onnx | 1.19.1
-onnx2tf | 1.29.22 ([3024b46](https://github.com/PINTO0309/onnx2tf/commit/3024b460764803793ebe30dc4ad7e405985a7cc5))
+onnx2tf | 1.29.23 ([062b646](https://github.com/PINTO0309/onnx2tf/commit/062b64687fbfa23a8eb60a150407a5b4075bcb0b))
 tensorflow | 2.19.0
 
 ## Summary
 Value | Count
 ---- | -----
 Total | 89
-:heavy_check_mark: Passed | 87
+:heavy_check_mark: Passed | 88
 :warning: Limitation | 0
-:x: Failed | 2
+:x: Failed | 1
 :heavy_minus_sign: Skipped | 0
 
 ## Details
@@ -49,7 +49,7 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 23. effnet_opset11_dynamic_axis | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 24. emotion-ferplus-8_rename | 8 | 8 | :ok: | :ok:
 :heavy_check_mark: | 25. face_detection_yunet_2022mar | 8 | 11 | :ok: | :ok:
-:x: | 26. face_landmarks_detector_facemeshv2_1x3x256x256 | 9 | 11 | :ok: | ValueError: Layer weight shape (1, 1, 128) not compatible with provided weight shape (16, 1, 1)
+:heavy_check_mark: | 26. face_landmarks_detector_facemeshv2_1x3x256x256 | 9 | 11 | :ok: | :ok:
 :heavy_check_mark: | 27. face_recognition_sface_2021dec-act_int8-wt_int8-quantized | 8 | 11 | ValidationError: No Op registered for QLinearMul with domain_version of 11 | :ok:
 :heavy_check_mark: | 28. face_recognition_sface_2021dec | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 29. faster_rcnn-10 | 8 | 10 | :ok: | :ok:
