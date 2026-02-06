@@ -1,4 +1,4 @@
-*Report generated at 2026-02-06T13:25:57Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([21751640697](https://github.com/PINTO0309/onnx2tf/actions/runs/21751640697)).*
+*Report generated at 2026-02-06T14:57:37Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([21754372880](https://github.com/PINTO0309/onnx2tf/actions/runs/21754372880)).*
 
 ## Environment
 Package | Version
@@ -6,16 +6,16 @@ Package | Version
 Platform | Linux-6.11.0-1018-azure-x86_64-with-glibc2.39
 Python | 3.12.12 (main, Oct 10 2025, 01:01:16) [GCC 13.3.0]
 onnx | 1.20.1
-onnx2tf | 2.0.0 ([086fd89](https://github.com/PINTO0309/onnx2tf/commit/086fd89e53af7d88b3f6f44fde0d23b002364e90))
+onnx2tf | 2.0.0 ([d1467aa](https://github.com/PINTO0309/onnx2tf/commit/d1467aa0a4eff2ff4639c75fb9f307c119d5cb1d))
 tensorflow | 2.19.0
 
 ## Summary
 Value | Count
 ---- | -----
 Total | 89
-:heavy_check_mark: Passed | 86
+:heavy_check_mark: Passed | 87
 :warning: Limitation | 0
-:x: Failed | 3
+:x: Failed | 2
 :heavy_minus_sign: Skipped | 0
 
 ## Details
@@ -39,7 +39,7 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 13. crnn_lite_lstm | 9 | 9 | :ok: | :ok:
 :heavy_check_mark: | 14. damoyolo_tinynasL20_T_192x192_post | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 15. deeplabv3_mobilenet_v3_large | 8 | 11 | :ok: | :ok:
-:heavy_check_mark: | 16. densenet-12 | 8 | 12 | :ok: | :ok:
+:x: | 16. densenet-12 | 8 | 12 | :ok: | • name='sng_Mul_1'
 :heavy_check_mark: | 17. depth_to_spase_17 | 8 | 17 | :ok: | :ok:
 :heavy_check_mark: | 18. detr_demo | 8 | 10 | :ok: | :ok:
 :heavy_check_mark: | 19. digits | 8 | 9 | :ok: | :ok:
@@ -52,7 +52,7 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 26. face_landmarks_detector_facemeshv2_1x3x256x256 | 9 | 11 | :ok: | :ok:
 :heavy_check_mark: | 27. face_recognition_sface_2021dec-act_int8-wt_int8-quantized | 8 | 11 | ValidationError: No Op registered for QLinearMul with domain_version of 11 | :ok:
 :heavy_check_mark: | 28. face_recognition_sface_2021dec | 8 | 11 | :ok: | :ok:
-:x: | 29. faster_rcnn-10 | 8 | 10 | :ok: | AttributeError: values
+:heavy_check_mark: | 29. faster_rcnn-10 | 8 | 10 | :ok: | :ok:
 :heavy_check_mark: | 30. fastestdet | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 31. fused_conv_clip | 8 | 16 | :ok: | :ok:
 :heavy_check_mark: | 32. fused_conv_hardsigmoid | 8 | 16 | :ok: | :ok:
@@ -68,7 +68,7 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 42. if_p2_11 | 6 | 11 | :ok: | :ok:
 :heavy_check_mark: | 43. if_p3_11 | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 44. imageclassifier | 8 | 10 | :ok: | :ok:
-:heavy_check_mark: | 45. inception-v2-9 | 8 | 9 | :ok: | :ok:
+:x: | 45. inception-v2-9 | 8 | 9 | :ok: | • name='sng_Mul_1'
 :heavy_check_mark: | 46. inverse11 | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 47. keras_rnn | 9 | 7 | :ok: | :ok:
 :heavy_check_mark: | 48. litetrack | 8 | 11 | :ok: | :ok:
@@ -77,7 +77,7 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 51. mnist | 8 | 9 | :ok: | :ok:
 :heavy_check_mark: | 52. mobilenetv2-12 | 8 | 12 | :ok: | :ok:
 :heavy_check_mark: | 53. mobilenetv2_1dot0_duke_1x3x256x128 | 9 | 11 | :ok: | :ok:
-:x: | 54. mosaic-9 | 8 | 9 | :ok: | • name=None
+:heavy_check_mark: | 54. mosaic-9 | 8 | 9 | :ok: | :ok:
 :heavy_check_mark: | 55. mosaic_11 | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 56. movenet_multipose_lightning_192x256_p6 | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 57. nanodet-plus-m_416 | 8 | 10 | :ok: | :ok:
@@ -98,7 +98,7 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 72. sinet_320_op | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 73. squeezenet1.0-12 | 7 | 12 | :ok: | :ok:
 :heavy_check_mark: | 74. super-resolution-10 | 8 | 10 | :ok: | :ok:
-:x: | 75. superpoint | 9 | 16 | :ok: | • name='/Where'
+:heavy_check_mark: | 75. superpoint | 9 | 16 | :ok: | :ok:
 :heavy_check_mark: | 76. swinir-m_64x64_12 | 7 | 12 | :ok: | :ok:
 :heavy_check_mark: | 77. text_recognition_CRNN_EN_2021sep | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 78. text_recognition_CRNN_EN_2023feb_fp16 | 8 | 11 | :ok: | :ok:
