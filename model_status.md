@@ -1,4 +1,4 @@
-*Report generated at 2026-02-06T12:48:02Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([21750651712](https://github.com/PINTO0309/onnx2tf/actions/runs/21750651712)).*
+*Report generated at 2026-02-06T13:25:57Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([21751640697](https://github.com/PINTO0309/onnx2tf/actions/runs/21751640697)).*
 
 ## Environment
 Package | Version
@@ -6,16 +6,16 @@ Package | Version
 Platform | Linux-6.11.0-1018-azure-x86_64-with-glibc2.39
 Python | 3.12.12 (main, Oct 10 2025, 01:01:16) [GCC 13.3.0]
 onnx | 1.20.1
-onnx2tf | 2.0.0 ([3f5e69a](https://github.com/PINTO0309/onnx2tf/commit/3f5e69abaae31d5a0499599786963b4bcf9d9f65))
+onnx2tf | 2.0.0 ([086fd89](https://github.com/PINTO0309/onnx2tf/commit/086fd89e53af7d88b3f6f44fde0d23b002364e90))
 tensorflow | 2.19.0
 
 ## Summary
 Value | Count
 ---- | -----
 Total | 89
-:heavy_check_mark: Passed | 83
+:heavy_check_mark: Passed | 86
 :warning: Limitation | 0
-:x: Failed | 6
+:x: Failed | 3
 :heavy_minus_sign: Skipped | 0
 
 ## Details
@@ -62,7 +62,7 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 36. fused_conv_tanh | 8 | 16 | :ok: | :ok:
 :heavy_check_mark: | 37. gender_googlenet | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 38. handpose_estimation_mediapipe_2022may | 8 | 11 | :ok: | :ok:
-:x: | 39. htnet_1x17x2_without_norm | 8 | 11 | :ok: | • name='/Hiremixer/blocks.0/ipc/ScatterND'
+:heavy_check_mark: | 39. htnet_1x17x2_without_norm | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 40. iat_llie_180x320 | 8 | 12 | :ok: | :ok:
 :heavy_check_mark: | 41. if_p1_11 | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 42. if_p2_11 | 6 | 11 | :ok: | :ok:
@@ -79,7 +79,7 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 53. mobilenetv2_1dot0_duke_1x3x256x128 | 9 | 11 | :ok: | :ok:
 :x: | 54. mosaic-9 | 8 | 9 | :ok: | • name=None
 :heavy_check_mark: | 55. mosaic_11 | 8 | 11 | :ok: | :ok:
-:x: | 56. movenet_multipose_lightning_192x256_p6 | 8 | 11 | :ok: | • name='ScatterND_69'
+:heavy_check_mark: | 56. movenet_multipose_lightning_192x256_p6 | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 57. nanodet-plus-m_416 | 8 | 10 | :ok: | :ok:
 :heavy_check_mark: | 58. object_tracking_dasiamrpn_kernel_cls1_2021nov | 8 | 9 | :ok: | :ok:
 :heavy_check_mark: | 59. object_tracking_dasiamrpn_kernel_r1_2021nov | 8 | 9 | :ok: | :ok:
@@ -94,7 +94,7 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 68. resnet18-v1-7 | 8 | 8 | :ok: | :ok:
 :heavy_check_mark: | 69. resnet50-v1-12 | 8 | 12 | :ok: | :ok:
 :heavy_check_mark: | 70. resnet50-v2-7 | 4 | 7 | :ok: | :ok:
-:x: | 71. scatternd_pattern | 9 | 11 | :ok: | • name='/ScatterND'
+:heavy_check_mark: | 71. scatternd_pattern | 9 | 11 | :ok: | :ok:
 :heavy_check_mark: | 72. sinet_320_op | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 73. squeezenet1.0-12 | 7 | 12 | :ok: | :ok:
 :heavy_check_mark: | 74. super-resolution-10 | 8 | 10 | :ok: | :ok:
