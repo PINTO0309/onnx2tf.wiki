@@ -1,4 +1,4 @@
-*Report generated at 2026-02-06T15:23:49Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([21755251204](https://github.com/PINTO0309/onnx2tf/actions/runs/21755251204)).*
+*Report generated at 2026-02-07T00:16:52Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([21770125611](https://github.com/PINTO0309/onnx2tf/actions/runs/21770125611)).*
 
 ## Environment
 Package | Version
@@ -6,16 +6,16 @@ Package | Version
 Platform | Linux-6.11.0-1018-azure-x86_64-with-glibc2.39
 Python | 3.12.12 (main, Oct 10 2025, 01:01:16) [GCC 13.3.0]
 onnx | 1.20.1
-onnx2tf | 2.0.0 ([16f9ab5](https://github.com/PINTO0309/onnx2tf/commit/16f9ab5ed96bfab3cf3983a59b2c78c34d7b5fe8))
+onnx2tf | 2.0.4 ([aff52ed](https://github.com/PINTO0309/onnx2tf/commit/aff52edfa2e8cde5a400415c0da4ab4bf7d840c0))
 tensorflow | 2.19.0
 
 ## Summary
 Value | Count
 ---- | -----
 Total | 89
-:heavy_check_mark: Passed | 87
+:heavy_check_mark: Passed | 89
 :warning: Limitation | 0
-:x: Failed | 2
+:x: Failed | 0
 :heavy_minus_sign: Skipped | 0
 
 ## Details
@@ -39,7 +39,7 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 13. crnn_lite_lstm | 9 | 9 | :ok: | :ok:
 :heavy_check_mark: | 14. damoyolo_tinynasL20_T_192x192_post | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 15. deeplabv3_mobilenet_v3_large | 8 | 11 | :ok: | :ok:
-:x: | 16. densenet-12 | 8 | 12 | :ok: | • name='sng_Mul_1'
+:heavy_check_mark: | 16. densenet-12 | 8 | 12 | :ok: | :ok:
 :heavy_check_mark: | 17. depth_to_spase_17 | 8 | 17 | :ok: | :ok:
 :heavy_check_mark: | 18. detr_demo | 8 | 10 | :ok: | :ok:
 :heavy_check_mark: | 19. digits | 8 | 9 | :ok: | :ok:
@@ -68,7 +68,7 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 42. if_p2_11 | 6 | 11 | :ok: | :ok:
 :heavy_check_mark: | 43. if_p3_11 | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 44. imageclassifier | 8 | 10 | :ok: | :ok:
-:x: | 45. inception-v2-9 | 8 | 9 | :ok: | • name='sng_Mul_1'
+:heavy_check_mark: | 45. inception-v2-9 | 8 | 9 | :ok: | :ok:
 :heavy_check_mark: | 46. inverse11 | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 47. keras_rnn | 9 | 7 | :ok: | :ok:
 :heavy_check_mark: | 48. litetrack | 8 | 11 | :ok: | :ok:
