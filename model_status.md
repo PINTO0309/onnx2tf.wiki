@@ -1,4 +1,4 @@
-*Report generated at 2026-02-16T13:54:11Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([22064829508](https://github.com/PINTO0309/onnx2tf/actions/runs/22064829508)).*
+*Report generated at 2026-02-17T00:43:24Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([22081562305](https://github.com/PINTO0309/onnx2tf/actions/runs/22081562305)).*
 
 ## Environment
 Package | Version
@@ -6,16 +6,16 @@ Package | Version
 Platform | Linux-6.14.0-1017-azure-x86_64-with-glibc2.39
 Python | 3.12.12 (main, Oct 10 2025, 01:01:16) [GCC 13.3.0]
 onnx | 1.20.1
-onnx2tf | 2.0.15 ([04b6a71](https://github.com/PINTO0309/onnx2tf/commit/04b6a71be6332429ceea042134647c8b78b7b85d))
+onnx2tf | 2.0.16 ([9e86077](https://github.com/PINTO0309/onnx2tf/commit/9e86077457d50e328ac666c2d7baa2e8ed70de9c))
 tensorflow | 2.19.0
 
 ## Summary
 Value | Count
 ---- | -----
 Total | 89
-:heavy_check_mark: Passed | 81
+:heavy_check_mark: Passed | 89
 :warning: Limitation | 0
-:x: Failed | 8
+:x: Failed | 0
 :heavy_minus_sign: Skipped | 0
 
 ## Details
@@ -30,14 +30,14 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 4. baseline_simplified | 8 | 13 | :ok: | :ok:
 :heavy_check_mark: | 5. big_slice_11 | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 6. caffenet-12 | 8 | 12 | :ok: | :ok:
-:x: | 7. convnext-det | 7 | 12 | :ok: | • name='/backbone/stages/1/downsample/0/Mul'
+:heavy_check_mark: | 7. convnext-det | 7 | 12 | :ok: | :ok:
 :heavy_check_mark: | 8. convtranspose_3_1_5_2 | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 9. convtranspose_4_5_2_2 | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 10. convtranspose_5_5_6_1 | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 11. convtranspose_6_5_5_8 | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 12. convtranspose_7_1_3_4 | 8 | 11 | :ok: | :ok:
-:x: | 13. crnn_lite_lstm | 9 | 9 | :ok: | • name=None
-:x: | 14. damoyolo_tinynasL20_T_192x192_post | 8 | 11 | :ok: | • name=None
+:heavy_check_mark: | 13. crnn_lite_lstm | 9 | 9 | :ok: | :ok:
+:heavy_check_mark: | 14. damoyolo_tinynasL20_T_192x192_post | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 15. deeplabv3_mobilenet_v3_large | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 16. densenet-12 | 8 | 12 | :ok: | :ok:
 :heavy_check_mark: | 17. depth_to_spase_17 | 8 | 17 | :ok: | :ok:
@@ -61,8 +61,8 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 35. fused_conv_sigmoid | 8 | 16 | :ok: | :ok:
 :heavy_check_mark: | 36. fused_conv_tanh | 8 | 16 | :ok: | :ok:
 :heavy_check_mark: | 37. gender_googlenet | 8 | 11 | :ok: | :ok:
-:x: | 38. handpose_estimation_mediapipe_2022may | 8 | 11 | :ok: | • name='StatefulPartitionedCall/model/Mul'
-:x: | 39. htnet_1x17x2_without_norm | 8 | 11 | :ok: | • name=None
+:heavy_check_mark: | 38. handpose_estimation_mediapipe_2022may | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 39. htnet_1x17x2_without_norm | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 40. iat_llie_180x320 | 8 | 12 | :ok: | :ok:
 :heavy_check_mark: | 41. if_p1_11 | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 42. if_p2_11 | 6 | 11 | :ok: | :ok:
@@ -84,7 +84,7 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 58. object_tracking_dasiamrpn_kernel_cls1_2021nov | 8 | 9 | :ok: | :ok:
 :heavy_check_mark: | 59. object_tracking_dasiamrpn_kernel_r1_2021nov | 8 | 9 | :ok: | :ok:
 :heavy_check_mark: | 60. object_tracking_dasiamrpn_model_2021nov | 8 | 9 | :ok: | :ok:
-:x: | 61. paddlepaddle_26_ocr | 8 | 11 | :ok: | • name='p2o.Squeeze.0'
+:heavy_check_mark: | 61. paddlepaddle_26_ocr | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 62. padsConv | 8 | 12 | :ok: | :ok:
 :heavy_check_mark: | 63. pidnet_S_cityscapes_192x320 | 6 | 11 | :ok: | :ok:
 :heavy_check_mark: | 64. ppmattingv2_stdc1_human_480x640 | 8 | 11 | :ok: | :ok:
@@ -100,8 +100,8 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 74. super-resolution-10 | 8 | 10 | :ok: | :ok:
 :heavy_check_mark: | 75. superpoint | 9 | 16 | :ok: | :ok:
 :heavy_check_mark: | 76. swinir-m_64x64_12 | 7 | 12 | :ok: | :ok:
-:x: | 77. text_recognition_CRNN_EN_2021sep | 8 | 11 | :ok: | • name='Squeeze_21'
-:x: | 78. text_recognition_CRNN_EN_2023feb_fp16 | 8 | 11 | :ok: | • name='Squeeze_21'
+:heavy_check_mark: | 77. text_recognition_CRNN_EN_2021sep | 8 | 11 | :ok: | :ok:
+:heavy_check_mark: | 78. text_recognition_CRNN_EN_2023feb_fp16 | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 79. tinyyolov2-8 | 8 | 8 | :ok: | :ok:
 :heavy_check_mark: | 80. version-RFB-640 | 8 | 9 | :ok: | :ok:
 :heavy_check_mark: | 81. yolact_edge_mobilenetv2_550x550 | 8 | 11 | :ok: | :ok:
