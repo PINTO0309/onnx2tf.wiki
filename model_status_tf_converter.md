@@ -1,4 +1,4 @@
-*Report generated at 2026-03-05T05:38:57Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([22703439904](https://github.com/PINTO0309/onnx2tf/actions/runs/22703439904)).*
+*Report generated at 2026-03-05T06:36:36Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([22705085803](https://github.com/PINTO0309/onnx2tf/actions/runs/22705085803)).*
 
 ## Environment
 Package | Version
@@ -6,7 +6,7 @@ Package | Version
 Platform | Linux-6.14.0-1017-azure-x86_64-with-glibc2.39
 Python | 3.12.13 (main, Mar  4 2026, 02:26:36) [GCC 13.3.0]
 onnx | 1.20.1
-onnx2tf | 2.2.0 ([bf8ed51](https://github.com/PINTO0309/onnx2tf/commit/bf8ed519dfb1b9d5b33ce361305c639ff1fdb172))
+onnx2tf | 2.2.0 ([a4a2714](https://github.com/PINTO0309/onnx2tf/commit/a4a27143e26539258e62932309f503ef5c27de1b))
 tensorflow | 2.19.0
 tflite_backend | tf_converter
 
@@ -14,9 +14,9 @@ tflite_backend | tf_converter
 Value | Count
 ---- | -----
 Total | 89
-:heavy_check_mark: Passed | 88
+:heavy_check_mark: Passed | 89
 :warning: Limitation | 0
-:x: Failed | 1
+:x: Failed | 0
 :heavy_minus_sign: Skipped | 0
 
 ## Details
@@ -71,7 +71,7 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 :heavy_check_mark: | 44. imageclassifier | 8 | 10 | :ok: | :ok:
 :heavy_check_mark: | 45. inception-v2-9 | 8 | 9 | :ok: | :ok:
 :heavy_check_mark: | 46. inverse11 | 8 | 11 | :ok: | :ok:
-:x: | 47. keras_rnn | 9 | 7 | :ok: | ValueError: An `initial_state` was passed that is not compatible with `cell.state_size`. Received `state_spec`=ListWrapper([]); however `cell.state_size` is [128]
+:heavy_check_mark: | 47. keras_rnn | 9 | 7 | :ok: | :ok:
 :heavy_check_mark: | 48. litetrack | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 49. mhformer_NxFxKxXY_1x27x17x2 | 8 | 11 | :ok: | :ok:
 :heavy_check_mark: | 50. mnist-12 | 7 | 12 | :ok: | :ok:
