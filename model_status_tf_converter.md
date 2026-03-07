@@ -1,4 +1,4 @@
-*Report generated at 2026-03-07T04:01:25Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([22791235877](https://github.com/PINTO0309/onnx2tf/actions/runs/22791235877)).*
+*Report generated at 2026-03-07T12:56:09Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([22799163216](https://github.com/PINTO0309/onnx2tf/actions/runs/22799163216)).*
 
 ## Environment
 Package | Version
@@ -6,7 +6,7 @@ Package | Version
 Platform | Linux-6.14.0-1017-azure-x86_64-with-glibc2.39
 Python | 3.12.13 (main, Mar  4 2026, 02:26:36) [GCC 13.3.0]
 onnx | 1.20.1
-onnx2tf | 2.3.0 ([549ca69](https://github.com/PINTO0309/onnx2tf/commit/549ca6938be6341cd9606dba5046a2759cd999d0))
+onnx2tf | 2.3.1 ([fb050c4](https://github.com/PINTO0309/onnx2tf/commit/fb050c4e27893bbe031fa787b83c0840ce3f3c5c))
 tensorflow | 2.19.0
 tflite_backend | tf_converter
 
