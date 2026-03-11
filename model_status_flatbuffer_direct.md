@@ -1,4 +1,4 @@
-*Report generated at 2026-03-10T15:11:35Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([22908184255](https://github.com/PINTO0309/onnx2tf/actions/runs/22908184255)).*
+*Report generated at 2026-03-11T12:45:01Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([22952345631](https://github.com/PINTO0309/onnx2tf/actions/runs/22952345631)).*
 
 ## Environment
 Package | Version
@@ -6,7 +6,7 @@ Package | Version
 Platform | Linux-6.14.0-1017-azure-x86_64-with-glibc2.39
 Python | 3.12.13 (main, Mar  4 2026, 02:26:36) [GCC 13.3.0]
 onnx | 1.20.1
-onnx2tf | 2.3.5 ([c4e415d](https://github.com/PINTO0309/onnx2tf/commit/c4e415d7612da09117ac3e68b3e46604f69633b3))
+onnx2tf | 2.3.6 ([0cda547](https://github.com/PINTO0309/onnx2tf/commit/0cda547cc1843bfa1f407fb1e51580eae598b1bf))
 tensorflow | 2.19.0
 tflite_backend | flatbuffer_direct
 
