@@ -2,7 +2,7 @@
 
 ## tf_converter
 
-*Report generated at 2026-03-18T00:15:57Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([23222044930](https://github.com/PINTO0309/onnx2tf/actions/runs/23222044930)).*
+*Report generated at 2026-03-19T10:47:45Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([23290440951](https://github.com/PINTO0309/onnx2tf/actions/runs/23290440951)).*
 
 ## Environment
 Package | Version
@@ -10,7 +10,7 @@ Package | Version
 Platform | Linux-6.14.0-1017-azure-x86_64-with-glibc2.39
 Python | 3.12.13 (main, Mar  4 2026, 02:26:36) [GCC 13.3.0]
 onnx | 1.20.1
-onnx2tf | 2.3.11 ([e02c403](https://github.com/PINTO0309/onnx2tf/commit/e02c403e8b672434a8f74b10f2dde44b7afcca9f))
+onnx2tf | 2.3.12 ([3a40da0](https://github.com/PINTO0309/onnx2tf/commit/3a40da09bf1c75c2a039b34de8dd79d548ab94fa))
 tensorflow | 2.19.0
 tflite_backend | tf_converter
 
@@ -123,7 +123,7 @@ Status | Model | IR | Opset | ONNX Checker | onnx2tf Converted
 
 ## flatbuffer_direct
 
-*Report generated at 2026-03-18T00:18:09Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([23222044930](https://github.com/PINTO0309/onnx2tf/actions/runs/23222044930)).*
+*Report generated at 2026-03-19T10:50:07Z via [GitHub Actions](https://github.com/PINTO0309/onnx2tf/actions) ([23290440951](https://github.com/PINTO0309/onnx2tf/actions/runs/23290440951)).*
 
 ## Environment
 Package | Version
@@ -131,7 +131,7 @@ Package | Version
 Platform | Linux-6.14.0-1017-azure-x86_64-with-glibc2.39
 Python | 3.12.13 (main, Mar  4 2026, 02:26:36) [GCC 13.3.0]
 onnx | 1.20.1
-onnx2tf | 2.3.11 ([e02c403](https://github.com/PINTO0309/onnx2tf/commit/e02c403e8b672434a8f74b10f2dde44b7afcca9f))
+onnx2tf | 2.3.12 ([3a40da0](https://github.com/PINTO0309/onnx2tf/commit/3a40da09bf1c75c2a039b34de8dd79d548ab94fa))
 tensorflow | 2.19.0
 tflite_backend | flatbuffer_direct
 
